@@ -6,8 +6,6 @@
 [![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-![Dashboard Preview](preview.png)
-
 Um painel analítico de **Business Intelligence e Faturamento** desenvolvido sob medida para controle de Royalties e faturamento de franquias. O sistema consolidado e detalhado permite que os gestores monitorem a saúde financeira da rede, apliquem descontos parametrizados e acompanhem o crescimento de forma transparente.
 
 ---
